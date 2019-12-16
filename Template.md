@@ -1,0 +1,1 @@
+Questa è la pagina dedicata alla spiegazione completa e dettagliata della funzionalità 'Templates'
