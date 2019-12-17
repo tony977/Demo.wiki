@@ -199,3 +199,91 @@ Il risultato sarà il seguente:
 ![24](https://github.com/tony977/Demo/blob/master/24.png)
 
 <hr>
+
+Selezionare il parametro “Maximum temperature at the moment” all’interno di “Weather parameters” e trascinarlo all’interno del messaggio
+
+<hr>
+
+![25](https://github.com/tony977/Demo/blob/master/25.png)
+
+![26](https://github.com/tony977/Demo/blob/master/26.png)
+
+<hr>
+
+Il nostro flusso è completo e il risultato finale è quello mostrato nella figura seguente:
+
+<hr>
+
+![27](https://github.com/tony977/Demo/blob/master/27.png)
+
+<hr>
+
+Nel menu a tendina “History” si avrà la storia delle modifiche apportate al flusso, selezionandone una tra quelle disponibili riporteremo il flusso a prima di quella modifica.
+
+<hr>
+
+![28](https://github.com/tony977/Demo/blob/master/28.png)
+
+<hr>
+
+Cliccare su SAVE per salvare il flusso:
+
+<hr>
+
+![29](https://github.com/tony977/Demo/blob/master/29.png)
+
+<hr>
+
+ Cosi facendo verrà creata una versione del flusso che sarà disponibile nella sezione relativa alle versioni
+
+<hr>
+
+![30](https://github.com/tony977/Demo/blob/master/30.png)
+
+<hr>
+
+Fare click su RUN per testare il corretto funzionamento del flusso
+
+<hr>
+
+![31](https://github.com/tony977/Demo/blob/master/31.png)
+
+<hr>
+
+Cliccare sulla sezione LOGS 
+
+<hr>
+
+![32](https://github.com/tony977/Demo/blob/master/32.png)
+
+<hr>
+
+Si aprirà la schermata di visualizzazione dei vari test run effettuati, in particolare nella colonna State potremmo verificare se il run è andato o meno a buon fine. Selezionare quello desiderato. 
+
+<hr>
+
+![33](https://github.com/tony977/Demo/blob/master/33.png)
+
+<hr>
+
+Si aprirà il dettaglio del log selezionato 
+
+<hr>
+
+![34](https://github.com/tony977/Demo/blob/master/34.png)
+
+<hr>
+
+Cliccando ancora una volta sul dettaglio del log la schermata che apparirà sarà simile alla seguente:
+
+<hr>
+
+![35](https://github.com/tony977/Demo/blob/master/35.png)
+
+<hr>
+
+Dopo aver verificato il log e che quindi il Run sia andato a buon fine possiamo cliccare sul pulsante PUBLISH all’interno dell’editor del flusso, che renderà effettivo il Trigger e farà partire il flusso quando si verificherà l’evento.
+
+<hr>
+
+![36](https://github.com/tony977/Demo/blob/master/36.png)
