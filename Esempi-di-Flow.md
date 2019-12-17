@@ -120,4 +120,82 @@ Nella schermata di configurazione di Condition nella colonna di sinistra, espand
 
 <hr>
 
+Espandere il campo Weather parameters, selezionare “Maximum temperature at the moment” e trascinarlo all’interno di Field name
 
+<hr>
+
+![16](https://github.com/tony977/Demo/blob/master/16.png)
+
+<hr>
+
+Dal menu a tendina selezionare l’operatore desiderato, che in questo esempio sarà “_it’s greater than or equal to_”
+
+<hr>
+
+![17](https://github.com/tony977/Demo/blob/master/17.png)
+
+<hr>
+
+Nel Field _name_ di destra inserire il parametro con cui si vuole verificare la condizione come mostrato nella figura seguente:
+
+<hr>
+
+![18](https://github.com/tony977/Demo/blob/master/18.png)
+
+<hr>
+
+Nella schermata dell’editor del Flow, selezionare tra i servizi disponibili quello relativo all’Email
+
+<hr>
+
+![19](https://github.com/tony977/Demo/blob/master/19.png)
+
+<hr>
+
+selezionare "Gmail":
+
+<hr>
+
+![20](https://github.com/tony977/Demo/blob/master/20.png)
+
+<hr>
+
+Trascinare il metodo _Send email_ all’interno del cerchio tratteggiato relativo al caso in cui la condizione sia verificata e cioè uguale a true.
+
+<hr>
+
+![21](https://github.com/tony977/Demo/blob/master/21.png)
+
+<hr>
+
+Si aprirà la schermata di configurazione del servizio Gmail. Scegliere un account Gmail tra quelli disponibili o aggiungerne uno nuovo cliccando su “_Add an account_”.
+
+<hr>
+
+![22](https://github.com/tony977/Demo/blob/master/22.png)
+
+<hr>
+
+La sezione centrale è relativa all’email che verrà inviata, nel caso si verificasse la condizione. Quindi riempire i campi con i valori che si desidera
+
+<hr>
+
+![23](https://github.com/tony977/Demo/blob/master/23.png)
+
+<hr>
+
+Per rendere dinamico il messaggio si possono inserire al suo interno i parametri provenienti dai nodi precedenti, cioè quelli disponibili nella colonna di sinistra. Selezionare quello desiderato, che in questo esempio sarà “Date” e trascinarlo all’interno del messaggio
+
+<hr>
+
+![24](https://github.com/tony977/Demo/blob/master/24.png)
+
+<hr>
+
+Il risultato sarà il seguente:
+
+<hr>
+
+![24](https://github.com/tony977/Demo/blob/master/24.png)
+
+<hr>
