@@ -184,7 +184,7 @@ La sezione centrale è relativa all’email che verrà inviata nel caso si verif
 
 <hr>
 
-Per rendere dinamico il messaggio si possono inserire al suo interno i parametri provenienti dai nodi precedenti, cioè quelli disponibili nella colonna di sinistra. Selezionare quello desiderato, che in questo esempio sarà “Date” e trascinarlo all’interno del messaggio
+Per rendere dinamico il messaggio si possono inserire al suo interno i parametri provenienti dai nodi precedenti, cioè quelli disponibili nella colonna di sinistra. Selezionare quello desiderato, che in questo esempio sarà “_Date_” e trascinarlo all’interno del messaggio
 
 <hr>
 
@@ -200,7 +200,7 @@ Il risultato sarà il seguente:
 
 <hr>
 
-Selezionare il parametro “Maximum temperature at the moment” all’interno di “Weather parameters” e trascinarlo all’interno del messaggio
+Selezionare il parametro “_Maximum temperature at the moment_” all’interno di “_Weather parameters_” e trascinarlo all’interno del messaggio:
 
 <hr>
 
@@ -218,7 +218,7 @@ Il nostro flusso è completo e il risultato finale è quello mostrato nella figu
 
 <hr>
 
-Nel menu a tendina “History” si avrà la storia delle modifiche apportate al flusso, selezionandone una tra quelle disponibili riporteremo il flusso a prima di quella modifica.
+Nel menu a tendina “_History_” si avrà la storia delle modifiche apportate al flusso, selezionandone una tra quelle disponibili riporteremo il flusso a prima di quella modifica.
 
 <hr>
 
@@ -226,7 +226,7 @@ Nel menu a tendina “History” si avrà la storia delle modifiche apportate al
 
 <hr>
 
-Cliccare su SAVE per salvare il flusso:
+Cliccare su _SAVE_ per salvare il flusso:
 
 <hr>
 
@@ -242,7 +242,7 @@ Cliccare su SAVE per salvare il flusso:
 
 <hr>
 
-Fare click su RUN per testare il corretto funzionamento del flusso
+Fare click su _RUN_ per testare il corretto funzionamento del flusso
 
 <hr>
 
@@ -250,7 +250,7 @@ Fare click su RUN per testare il corretto funzionamento del flusso
 
 <hr>
 
-Cliccare sulla sezione LOGS 
+Cliccare sulla sezione _LOGS_ 
 
 <hr>
 
@@ -258,7 +258,7 @@ Cliccare sulla sezione LOGS
 
 <hr>
 
-Si aprirà la schermata di visualizzazione dei vari test run effettuati, in particolare nella colonna State potremmo verificare se il run è andato o meno a buon fine. Selezionare quello desiderato. 
+Si aprirà la schermata di visualizzazione dei vari test run effettuati, in particolare nella colonna "State" potremmo verificare se il _run_ è andato o meno a buon fine. Selezionare quello desiderato.
 
 <hr>
 
@@ -266,7 +266,7 @@ Si aprirà la schermata di visualizzazione dei vari test run effettuati, in part
 
 <hr>
 
-Si aprirà il dettaglio del log selezionato 
+Si aprirà il dettaglio del log selezionato:
 
 <hr>
 
@@ -282,7 +282,7 @@ Cliccando ancora una volta sul dettaglio del log la schermata che apparirà sar�
 
 <hr>
 
-Dopo aver verificato il log e che quindi il Run sia andato a buon fine possiamo cliccare sul pulsante PUBLISH all’interno dell’editor del flusso, che renderà effettivo il Trigger e farà partire il flusso quando si verificherà l’evento.
+Dopo aver verificato il log e che quindi il Run sia andato a buon fine, possiamo cliccare sul pulsante _PUBLISH_ all’interno dell’editor del flusso, che renderà effettivo il Trigger e farà partire il flusso quando si verificherà l’evento.
 
 <hr>
 
