@@ -12,7 +12,7 @@ Per creare un nuovo Flusso selezionare Flows dal menu a sinistra della console d
 
 <hr>
 
-Si aprirà la schermata di configurazione iniziale composta da 4 step, nel primo si dovrà inserire il nome del flusso e la descrizione se necessaria.
+Si aprirà la schermata di configurazione iniziale composta da 4 step, nel primo si dovrà inserire il nome del flusso e la descrizione se necessaria:
 
 <hr>
 
@@ -29,12 +29,12 @@ Il secondo step invece riguarda la scelta del **Trigger**, cioè l’azione che 
 
 <hr>
  
-In questo esempio andremo direttamente all’ultimo step poiché il terzo step riguarda la scelta dell’account utilizzato nel caso avessimo scelto un trigger di tipo Email, Gmail o Outlook. Rimandiamo alla sezione … per la spiegazione completa sui tipi di Trigger.
+In questo esempio andremo direttamente all’ultimo step poiché il terzo step riguarda la scelta dell’account utilizzato nel caso avessimo scelto un trigger di tipo Email (Gmail o Outlook). Rimandiamo alla sezione … per la spiegazione completa sui tipi di Trigger.
 
 Nell’ultimo step configureremo il Trigger da noi scelto. 
-Nel caso del WebHook sceglieremo se il metodo della request sarà di tipo GET o POST, se sarà richiesta un’autenticazione e se saranno previsti dei parametri di input (Rimandiamo alla sezione … per la spiegazione completa sul Trigger WebHook). 
+Nel caso del WebHook sceglieremo se il metodo della request sarà di tipo _GET_ o _POST_, se sarà richiesta un’autenticazione e se saranno previsti dei parametri di input (Rimandiamo alla sezione … per la spiegazione completa sul Trigger WebHook). 
 
-Per semplificazione il trigger è stato così configurato: metodo GET, senza autenticazione e senza parametri d’ingresso, finita la configurazione clicchiamo su SUBMIT.
+Per semplificazione il trigger è stato così configurato: metodo GET, senza autenticazione e senza parametri d’ingresso. Finita la configurazione clicchiamo su _SUBMIT_.
 
 <hr> 
 
@@ -43,7 +43,7 @@ Per semplificazione il trigger è stato così configurato: metodo GET, senza aut
 <hr>
 
 Si aprirà l’editor del flusso. 
-Nella colonna di sinistra, dov’è presente una lista di servizi già configurati, cliccare sul servizio Weather che restituirà una serie di metodi, trascinare il metodo “5 day weather forecast” all’interno del cerchio tratteggiato così come mostrato nelle figure seguenti:
+Nella colonna di sinistra, dov’è presente una lista di servizi già configurati, cliccare sul servizio Weather che restituirà una serie di metodi. Trascinare il metodo _“5 day weather forecast”_ all’interno del cerchio tratteggiato così come mostrato nelle figure seguenti:
 
 <hr>
 
@@ -63,7 +63,7 @@ Selezionare lo Stato di cui si vuole verificare il meteo, il codice postale dell
 
 <hr>
 
-La sezione relativa alla città si riempirà automaticamente, una volta finito clicchiamo su SAVE.
+La sezione relativa alla città si riempirà automaticamente. Una volta finito clicchiamo su _SAVE_.
 
 <hr>
 
@@ -88,7 +88,7 @@ nella sezione in basso dell’editor del flusso, quella relativa alle operations
 
 <hr>
 
-Si aprirà la pagina di configurazione dell’Iterator, dove nella colonna di sinistra si avrà la sezione “Previous nodes” relativa agli output provenienti dai nodi precedenti. 
+Si aprirà la pagina di configurazione dell’Iterator, dove nella colonna di sinistra si avrà la sezione _“Previous nodes”_ relativa agli output provenienti dai nodi precedenti. 
 
 <hr>
 
@@ -96,7 +96,7 @@ Si aprirà la pagina di configurazione dell’Iterator, dove nella colonna di si
 
 <hr>
 
-Espandere il nodo Weather e nel menu a tendina trascinare l’output “List” all’interno del quadrato tratteggiato (Drag list here), salvare.
+Espandere il nodo Weather e nel menu a tendina trascinare l’output “_List_” all’interno del quadrato tratteggiato (Drag list here) poi salvare.
 
 <hr>
 
@@ -104,7 +104,7 @@ Espandere il nodo Weather e nel menu a tendina trascinare l’output “List” 
 
 <hr>
  
-Selezionare _**Condition **_nel menu delle Operations e trascinarla all’interno del cerchio tratteggiato.
+Selezionare _Condition _nel menu delle Operations e trascinarla all’interno del cerchio tratteggiato.
 
 <hr>
 
@@ -120,7 +120,7 @@ Nella schermata di configurazione di Condition nella colonna di sinistra, espand
 
 <hr>
 
-Espandere il campo Weather parameters, selezionare “Maximum temperature at the moment” e trascinarlo all’interno di Field name
+Espandere il campo Weather parameters, selezionare _“Maximum temperature at the moment”_ e trascinarlo all’interno di Field name
 
 <hr>
 
@@ -136,7 +136,7 @@ Dal menu a tendina selezionare l’operatore desiderato, che in questo esempio s
 
 <hr>
 
-Nel Field _name_ di destra inserire il parametro con cui si vuole verificare la condizione come mostrato nella figura seguente:
+Nel Field _"Name"_ di destra inserire il parametro con cui si vuole verificare la condizione come mostrato nella figura seguente:
 
 <hr>
 
@@ -144,7 +144,7 @@ Nel Field _name_ di destra inserire il parametro con cui si vuole verificare la 
 
 <hr>
 
-Nella schermata dell’editor del Flow, selezionare tra i servizi disponibili quello relativo all’Email
+Nella schermata dell’editor del "_Flow_" selezionare tra i servizi disponibili quello relativo all’Email:
 
 <hr>
 
@@ -152,7 +152,7 @@ Nella schermata dell’editor del Flow, selezionare tra i servizi disponibili qu
 
 <hr>
 
-selezionare "Gmail":
+selezionare "_Gmail_":
 
 <hr>
 
@@ -160,7 +160,7 @@ selezionare "Gmail":
 
 <hr>
 
-Trascinare il metodo _Send email_ all’interno del cerchio tratteggiato relativo al caso in cui la condizione sia verificata e cioè uguale a true.
+Trascinare il metodo _"Send email"_ all’interno del cerchio tratteggiato relativo al caso in cui la condizione sia verificata, cioè uguale a _true_
 
 <hr>
 
@@ -176,7 +176,7 @@ Si aprirà la schermata di configurazione del servizio Gmail. Scegliere un accou
 
 <hr>
 
-La sezione centrale è relativa all’email che verrà inviata, nel caso si verificasse la condizione. Quindi riempire i campi con i valori che si desidera
+La sezione centrale è relativa all’email che verrà inviata nel caso si verificasse la condizione. Quindi riempire i campi con i valori che si desidera:
 
 <hr>
 
